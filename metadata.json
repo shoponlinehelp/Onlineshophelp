@@ -1,0 +1,6 @@
+{
+  "name": "Lakshya Baker & Sweets",
+  "description": "Presentation website for Lakshya Baker & Sweets in Katehri Bazar, Ambedkar Nagar. Showcase menu, contact details, directions, and interactive assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

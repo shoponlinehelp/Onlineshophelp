@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Tiro Devanagari Hindi', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, .font-serif {
+    font-family: 'Rozha One', 'Tiro Devanagari Hindi', serif;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
